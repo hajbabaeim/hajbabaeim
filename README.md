@@ -1,6 +1,8 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=00ADD8&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Mo+Hajbabaei;Backend+Engineer+%7C+Go+%7C+Distributed+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&repeat=true&width=450&height=45&lines=Mo+Hajbabaei" alt="Name" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&repeat=true&width=520&height=30&lines=Go+Backend+Engineer;Distributed+Systems+%26+Microservices;Payment+Systems+%26+Blockchain" alt="Subtitle" />
 </div>
 
 <br/>
@@ -78,24 +80,19 @@ Blockchain / Web3      ███████████████░░░░
 
 ---
 
-## GitHub Activity
+## Highlights
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hajbabaeim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00ADD8&icon_color=00ADD8&text_color=c9d1d9" width="49%" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hajbabaeim&theme=tokyonight&hide_border=true&background=0D1117&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8" width="49%" alt="GitHub Streak"/>
+
+| | |
+|:---:|:---:|
+| **8+** Years of Experience | **Go** Primary Language |
+| **Microservices** at Scale | **Payment Systems** & Fintech |
+| **Blockchain** & Smart Contracts | **AWS** Cloud Infrastructure |
+
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hajbabaeim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00ADD8&text_color=c9d1d9&langs_count=8" width="40%" alt="Top Languages"/>
-</div>
-
----
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hajbabaeim&bg_color=0D1117&color=00ADD8&line=00ADD8&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Contribution Graph"/>
-</div>
+> *"I believe in writing code that is not just functional, but maintainable, observable, and built to evolve."*
 
 ---
 
