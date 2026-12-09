@@ -1,30 +1,4 @@
 <!-- HEADER -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=00ADD8&center=true&vCenter=true&repeat=true&width=450&height=45&lines=Mo+Hajbabaei" alt="Name" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=18&duration=3000&pause=2000&color=58A6FF&center=true&vCenter=true&repeat=true&width=520&height=30&lines=Go+Backend+Engineer;Distributed+Systems+%26+Microservices;Payment+Systems+%26+Blockchain" alt="Subtitle" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://linkedin.com/in/hajbabaeim">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:mo.hajbabaei.m@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/hajbabaeim">
-    <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=for-the-badge" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=hajbabaeim&style=for-the-badge&color=00ADD8&label=Profile+Views" alt="Profile Views"/>
-</div>
-
----
-
 ## About Me
 
 Backend engineer with **8+ years** of experience designing and building **high-performance microservices** and **distributed systems** in **Go**. Deep expertise in payment platforms, blockchain infrastructure, and event-driven architectures — with a strong focus on reliability, observability, and automation.
